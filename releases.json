@@ -2,8 +2,35 @@
   "schemaVersion": 1,
   "product": "Kinvent Companion",
   "repo": "kinvent/companion-ble-app",
-  "updatedAt": "2026-12-09T14:34:59.908Z",
+  "updatedAt": "2026-12-17T23:18:25.253Z",
   "releases": [
+    {
+      "version": "2026.12.1",
+      "assets": [
+        {
+          "name": "Kinvent-Companion-Setup-2026.12.1-x64.exe",
+          "os": "windows",
+          "arch": "x64",
+          "kind": "installer",
+          "size": 115310968,
+          "sha256": "f57893145b824141f84358d792a7fdba00126fa7a3c2a9826e67a30c74edd93d",
+          "url": "https://github.com/kinvent/companion-ble-app/releases/download/companion-v2026.12.1/Kinvent-Companion-Setup-2026.12.1-x64.exe"
+        },
+        {
+          "name": "Kinvent-Companion-2026.12.1-arm64.dmg",
+          "os": "mac",
+          "arch": "arm64",
+          "kind": "dmg",
+          "size": 135152675,
+          "sha256": "41c3912aefd4a55bf1620ceae168ab7e72c7ced605112f23d8e3dc456963fb94",
+          "url": "https://github.com/kinvent/companion-ble-app/releases/download/companion-v2026.12.1/Kinvent-Companion-2026.12.1-arm64.dmg"
+        }
+      ],
+      "tag": "companion-v2026.12.1",
+      "releaseUrl": "https://github.com/kinvent/companion-ble-app/releases/tag/companion-v2026.12.1",
+      "publishedAt": "2026-12-17T23:16:29Z",
+      "updatedAt": "2026-12-17T23:18:25.253Z"
+    },
     {
       "version": "2026.11.1",
       "assets": [
